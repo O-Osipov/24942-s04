@@ -6,3 +6,4 @@ m01 second line
 m02 bugfilks
 m01 third line
 m02 new endline
+m04 newline for named stash modify it again
