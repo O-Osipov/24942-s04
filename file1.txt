@@ -1,5 +1,6 @@
 file1
 
 m01 first line
-m01 second line
+m01 second lin
+m02 bugfilks
 m01 third line
