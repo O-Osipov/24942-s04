@@ -1,9 +1,7 @@
 file1
 
 m01 first line
-m02 new line between second and third
-m01 second line
+m01 second lin
 m02 bugfilks
 m01 third line
-m02 new endline
-m04 newline for named stash modify it again
+02 new endline
